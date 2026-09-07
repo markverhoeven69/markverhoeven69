@@ -33,7 +33,7 @@ I work at the intersection of **Product Strategy × AI × Business Impact**, fro
 
 **Key product decision:** Reframe from improving document handling to supporting evidence-grounded decisions.
 
-**What it demonstrates:** A proposed AI-first product discovery and strategic reframing across B2B SaaS and a financial-services context, with hypotheses, prototype-led validation design, eval design, economics, and trust boundaries.
+**What it demonstrates:** AI-first product discovery and strategic reframing for B2B SaaS — connecting customer value, evidence-grounded AI, evaluation, economics, uncertainty and human decision boundaries.
 
 ### CREATE
 
