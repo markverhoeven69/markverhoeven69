@@ -7,6 +7,10 @@ I translate complex business challenges into valuable, trustworthy and scalable
 Data & AI products, combining strategic thinking and product leadership with
 hands-on product development.
 
+I'm open to senior product management and product leadership opportunities where
+I can help organisations turn Data & AI into valuable, trustworthy and scalable
+products.
+
 ---
 
 ## Professional product leadership
@@ -53,7 +57,7 @@ permitted.
 - **Independent product development** is work I built and operated myself.
 - **Educational projects** follow a programme's structure; the analysis and
   choices are my own.
-- Every case ends with an **evidence table** that separates what was
+- Every case includes an **evidence table** that separates what was
   researched, designed, built, observed and validated, and what is not claimed.
   Figures marked illustrative are not results.
 
