@@ -34,12 +34,13 @@ hands-on product development.
 
 | # | Case | Business question | Case type and status |
 |---|---|---|---|
-| 01 | **Data Platform Strategy & Adoption** | How do you make the governed data platform the easiest path for teams? | Recruitment assignment · *case study in preparation* |
-| 02 | **[AI Job Agent](https://github.com/markverhoeven69/ai-job-agent-case-study)** | Can an AI agent turn an overload of vacancies into a few evidence-based decisions? | Independently built and operated product · paused since November 2026 |
-| 03 | **[AI-first B2B SaaS Product Strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case)** | Should document-centric software evolve into evidence-grounded decision support? | Recruitment assignment · strategy and discovery |
-| 04 | **Business Architecture & Integration** | How do you scale document creation across a software ecosystem through reuse, integration and clear ownership? | Recruitment assignment · *case study in preparation* |
-| 05 | **[AI Lifestyle Companion](https://github.com/markverhoeven69/ai-product-strategy)** | Can an AI companion turn lifestyle data into small, trusted daily actions? | Independent product concept · strategy and prototypes |
-| 06 | **Predictive Analytics** | How do model outcomes translate into business KPIs? | Academic case, TU/e · *planned for 2027* |
+| 01 | **Data Platform Strategy & Adoption**<br>*From central platform to preferred platform* | How do you make the governed data platform the easiest path for teams? | Independent recruitment case study · proposed approach, not implemented · *publication in preparation* |
+| 02 | **[AI Job Agent](https://github.com/markverhoeven69/ai-job-agent-case-study)**<br>*Human-in-the-loop decision support* | Can an AI agent turn an overload of vacancies into a few evidence-based decisions? | Independently built and operated product · paused since November 2026 |
+| 03 | **[AI-first B2B SaaS Product Strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case)**<br>*From document management to decision management* | Should document-centric software evolve into evidence-grounded decision support? | Independent recruitment case study · proposed approach, not implemented |
+| 04 | **Business Architecture & Integration**<br>*Scalable document creation through reuse and integration* | How do you scale document creation across a software ecosystem through reuse, integration and clear ownership? | Independent recruitment case study · proposed approach, not implemented · *publication in preparation* |
+| 05 | **[AI Lifestyle Companion](https://github.com/markverhoeven69/ai-product-strategy)**<br>*AI product strategy and economics* | Can an AI companion turn lifestyle data into small, trusted daily actions? | Product strategy and business case (Product School), with related independent prototyping · not validated with users |
+
+Predictive Analytics (TU/e) will be added once publication is permitted.
 
 ## How I work
 
@@ -56,7 +57,7 @@ hands-on product development.
 
 ## A note on these cases
 
-Recruitment cases are independently developed strategic assignments,
+Recruitment case studies are independently developed strategic proposals,
 anonymised and **not implemented client projects**. Prototypes are learning
 tools, not production-ready enterprise products. Each case states its own
 evidence and validation status.
