@@ -1,57 +1,65 @@
-# Hi, I'm Mark 👋
+# Mark Verhoeven
 
-## AI Product Leader turning AI opportunities into products that work in the real world.
+### Senior Product Manager & Product Leader
+**Business Strategy × Data & AI × Product Leadership**
 
-I work at the intersection of **Product Strategy × AI × Business Impact**, from problem/thesis through prototyping, evaluation, guardrails, and production validation.
+I translate complex business challenges into valuable, trustworthy and scalable
+Data & AI products. I combine strategic thinking and product leadership with
+hands-on product development.
 
-10+ years building and leading digital products across SaaS, platforms and regulated environments — now focused on AI-native product strategy and execution.
+---
 
-## What I focus on
+## Background
 
-- **AI Product Strategy** — Turning emerging capabilities into clear product theses, choices, and business value.
-- **AI Prototyping & Validation** — Testing the highest-risk assumptions early with evidence.
-- **AI Evals & Trust** — Designing evaluation, guardrails, and human oversight into the product.
-- **Prototype → Production** — Closing the gap between a promising demo and a product that works reliably.
+- Senior Product Management and Product Leadership experience across
+  **healthcare technology, financial SaaS and digital marketplaces**.
+- Product Manager at **Recornect** · Product Manager at **Fiscaal-Online** ·
+  Head of IT & Product Owner at **BedandBreakfast.eu**.
+- Led international product development involving approximately **20 developers
+  across the Netherlands and Vietnam**.
+- Led multidisciplinary product teams spanning Product Owners, technical
+  architecture, hardware product management and data engineering.
+- Experience in product strategy, customer discovery, stakeholder alignment,
+  cloud transformation, platform development and commercial growth.
+- Currently specialising further in Data & AI through **Eindhoven University of
+  Technology (TU/e)** and **eight Product School certifications**.
 
-## Selected AI Product Work
+## What I bring
 
-### BUILD & OPERATE
+| Business Strategy | Data & AI | Product Leadership |
+|---|---|---|
+| Business understanding, value creation, product economics and strategic decisions | Data platforms and adoption, analytics, AI agents, evaluation and governance | Product direction, stakeholder alignment, prioritisation and execution |
 
-**[AI Job Agent — Human-in-the-loop decision support](https://github.com/markverhoeven69/ai-job-agent-case-study)**
+## Portfolio
 
-**Product problem:** Senior job searches create too much low-quality information and too little decision support.
-
-**Key product decision:** Optimize for opportunity quality × candidate fit × evidence strength, max 3, no padding.
-
-**What it demonstrates:** Product thesis through staged evaluation, deterministic guardrails, production use, and structured human feedback. My strongest prototype-to-production case.
-
-### TRANSFORM
-
-**[From Document Management to Decision Management — AI-first B2B product strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case)**
-
-**Product problem:** Document-centric B2B products risk treating AI as incremental instead of reconsidering the information-to-decision flow.
-
-**Key product decision:** Reframe from improving document handling to supporting evidence-grounded decisions.
-
-**What it demonstrates:** AI-first product discovery and strategic reframing for B2B SaaS — connecting customer value, evidence-grounded AI, evaluation, economics, uncertainty and human decision boundaries.
-
-### CREATE
-
-**[AI Lifestyle Companion — Strategy & prototype case](https://github.com/markverhoeven69/ai-product-strategy)**
-
-**Product problem:** Lifestyle products collect data but often fail to turn it into trusted personalized action.
-
-**Key product decision:** Treat personalization, model economics, platform dependency, evaluation, and human safety boundaries as product-design questions from the start.
-
-**What it demonstrates:** Greenfield AI product strategy and product-system design connecting customer value, personalization, product economics, evaluation design, governance, and platform risk.
+| # | Case | Business question | Case type and status |
+|---|---|---|---|
+| 01 | **Data Platform Strategy & Adoption** | How do you make the governed data platform the easiest path for teams? | Recruitment assignment · *case study in preparation* |
+| 02 | **[AI Job Agent](https://github.com/markverhoeven69/ai-job-agent-case-study)** | Can an AI agent turn an overload of vacancies into a few evidence-based decisions? | Independently built and operated product · paused since November 2026 |
+| 03 | **[AI-first B2B SaaS Product Strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case)** | Should document-centric software evolve into evidence-grounded decision support? | Recruitment assignment · strategy and discovery |
+| 04 | **Business Architecture & Integration** | How do you scale document creation across a software ecosystem through reuse, integration and clear ownership? | Recruitment assignment · *case study in preparation* |
+| 05 | **[AI Lifestyle Companion](https://github.com/markverhoeven69/ai-product-strategy)** | Can an AI companion turn lifestyle data into small, trusted daily actions? | Independent product concept · strategy and prototypes |
+| 06 | **Predictive Analytics** | How do model outcomes translate into business KPIs? | Academic case, TU/e · *planned for 2027* |
 
 ## How I work
 
-**Strategy → Discovery → Prototype → Evaluate → Production → Learn**
+- **Start with the business problem.** Technology follows value, not the other
+  way round.
+- **Make the governed path the easiest path.** Adoption is designed, not
+  mandated.
+- **Evidence before claims.** Separate what is researched, assumed, built,
+  observed and validated.
+- **Design decision boundaries explicitly.** Be clear about what is automated,
+  what is assisted and what stays a human decision.
+- **Prototype to learn.** Test the riskiest assumptions early, and with the
+  least effort.
 
-I start with the user problem and product thesis, prototype the highest-risk assumptions, separate deterministic, probabilistic, and human decisions, and define evals and guardrails before increasing autonomy.
+## A note on these cases
 
-Modern AI-assisted development shortens the distance to evidence. The objective is faster, better-informed product decisions — not more code or more AI.
+Recruitment cases are independently developed strategic assignments,
+anonymised and **not implemented client projects**. Prototypes are learning
+tools, not production-ready enterprise products. Each case states its own
+evidence and validation status.
 
 ## Contact
 
