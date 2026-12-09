@@ -17,9 +17,9 @@ technology, financial SaaS and digital marketplaces.
 
 | | |
 |---|---|
-| **Leading product teams** | Led multidisciplinary product teams spanning Product Owners, technical architecture, hardware product management and data engineering, and international software development with approximately **20 developers across the Netherlands and Vietnam**. |
+| **Leading product teams** | Led multidisciplinary product teams, and led and coordinated international software development with approximately **20 developers across the Netherlands and Vietnam**, working closely with technical architects, hardware product management and data engineering. |
 | **Building and developing people** | Led and coached Product Owners; shaped team composition and competency planning; held performance and professional development conversations. |
-| **Strategy and growth** | SaaS product strategy and cloud transformation; commercial strategy and business growth. |
+| **Strategy, customers and growth** | SaaS product strategy and cloud transformation; customer discovery and stakeholder management; commercial strategy and business growth. |
 | **Data & AI** | AI-enabled product innovation, now deepened through **Eindhoven University of Technology (TU/e)** and **eight Product School certifications**. |
 
 ## What I bring
@@ -37,7 +37,7 @@ type and evidence level.
 |---|---|---|---|
 | 01 | **Data Platform Strategy & Adoption**<br>*From central platform to preferred platform* | How do you make the governed data platform the easiest path for teams? | Recruitment case study · proposal, not implemented · *in preparation* |
 | 02 | **[AI Job Agent](https://github.com/markverhoeven69/ai-job-agent-case-study)**<br>*Human-in-the-loop decision support* | Can an AI agent turn an overload of vacancies into a few evidence-based decisions? | Independent product development · built and used; paused since November 2026 |
-| 03 | **AI-first B2B SaaS Product Strategy**<br>*From document management to decision management* | Should document-centric software evolve into evidence-grounded decision support? | Recruitment case study · proposal, not implemented · *in preparation* |
+| 03 | **[AI-first B2B SaaS Product Strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case)**<br>*From document management to decision management* | Should document-centric software evolve into evidence-grounded decision support? | Recruitment case study · proposal, not implemented |
 | 04 | **Business Architecture & Integration**<br>*Scalable document creation through reuse and integration* | How do you scale document creation across a software ecosystem through reuse, integration and clear ownership? | Recruitment case study · proposal, not implemented · *in preparation* |
 | 05 | **[AI Lifestyle Companion](https://github.com/markverhoeven69/ai-product-strategy)**<br>*AI product strategy, economics and safety* | Can an AI companion turn lifestyle data into small, trusted daily actions? | Educational project (Product School) with related independent prototyping · not validated with users |
 
