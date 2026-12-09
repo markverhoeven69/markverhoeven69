@@ -39,10 +39,10 @@ type and evidence level.
 
 | # | Case | Business question | Case type · status |
 |---|---|---|---|
-| 01 | **Data Platform Strategy & Adoption**<br>*From central platform to preferred platform* | How do you make the governed data platform the easiest path for teams? | Recruitment case study · proposal, not implemented · *in preparation* |
+| 01 | **[Data Platform Strategy & Adoption](https://github.com/markverhoeven69/data-platform-strategy)**<br>*From central platform to preferred platform* | How do you make the governed data platform the easiest path for teams? | Recruitment case study · proposal, not implemented |
 | 02 | **[AI Job Agent](https://github.com/markverhoeven69/ai-job-agent-case-study)**<br>*Human-in-the-loop decision support* | Can an AI agent turn an overload of vacancies into a few evidence-based decisions? | Independent product development · built and used; paused since November 2026 |
 | 03 | **[AI-first B2B SaaS Product Strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case)**<br>*From document management to decision management* | Should document-centric software evolve into evidence-grounded decision support? | Recruitment case study · proposal, not implemented |
-| 04 | **Business Architecture & Integration**<br>*Scalable document creation through reuse and integration* | How do you scale document creation across a software ecosystem through reuse, integration and clear ownership? | Recruitment case study · proposal, not implemented · *in preparation* |
+| 04 | **[Business Architecture & Integration](https://github.com/markverhoeven69/digital-architecture-integration-case)**<br>*Scalable document creation through reuse and integration* | How do you scale document creation across a software ecosystem through reuse, integration and clear ownership? | Recruitment case study · proposal, not implemented |
 | 05 | **[AI Lifestyle Companion](https://github.com/markverhoeven69/ai-product-strategy)**<br>*AI product strategy, economics and safety* | Can an AI companion turn lifestyle data into small, trusted daily actions? | Educational project (Product School) with related independent prototyping · not validated with users |
 
 A sixth case, on predictive analytics, will be added once publication is
