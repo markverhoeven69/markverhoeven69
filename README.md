@@ -1,8 +1,17 @@
 <img src="assets/profile-header.png" width="100%" alt="Mark Verhoeven, Senior Product Manager and Product Leader: Business Strategy × Data & AI × Product Leadership">
 
-**Data & AI Product Portfolio | Mark Verhoeven**
+# Mark Verhoeven
 
-Five case studies demonstrating how I translate complex business challenges into valuable, trustworthy and scalable Data & AI products — combining product strategy, leadership and hands-on AI development.
+### Senior Product Manager & Product Leader
+**Business Strategy × Data & AI × Product Leadership**
+
+I translate complex business challenges into valuable, trustworthy and scalable
+Data & AI products, combining strategic thinking and product leadership with
+hands-on product development.
+
+I'm open to senior product management and product leadership opportunities where
+I can help organisations turn Data & AI into valuable, trustworthy and scalable
+products.
 
 ---
 
