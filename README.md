@@ -1,3 +1,5 @@
+<img src="assets/profile-header.png" width="100%" alt="Mark Verhoeven, Senior Product Manager and Product Leader: Business Strategy × Data & AI × Product Leadership">
+
 # Mark Verhoeven
 
 ### Senior Product Manager & Product Leader
